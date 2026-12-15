@@ -122,7 +122,7 @@ Unused XIAO pins are marked as no-connect in the schematic, and VBUS (5 V) is no
 | - | 1 | BME280 I2C module, 4-pin (VIN, GND, SCL, SDA) | Plugs into J2. Make sure it is BME280, not BMP280 (BMP280 has no humidity) |
 | SW1 | 1 | EC11 rotary encoder with push switch | `RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm` |
 | C1 | 1 | 100 nF capacitor, 0805 | `C_0805_2012Metric` |
-| C2 | 1 | 10 uF capacitor, 0805 | `C_0805_2012Metric` |
+| C2 | 1 | 10 µF capacitor, 0805 | `C_0805_2012Metric` |
 
 ## Design decisions
 
