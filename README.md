@@ -113,16 +113,17 @@ Unused XIAO pins are marked as no-connect in the schematic, and VBUS (5 V) is no
 
 ## Bill of materials
 
-| Ref | Qty | Part | Footprint / notes |
-|---|---|---|---|
-| U1 | 1 | Seeed XIAO RP2040 | `XIAO-RP2040-DIP` |
-| J1 | 1 | 4-pin 2.54 mm pin socket (for OLED) | `PinSocket_1x04_P2.54mm_Vertical` |
-| - | 1 | 0.96" 128x64 I2C OLED, SSD1306, 4-pin | Plugs into J1, address 0x3C |
-| J2 | 1 | 4-pin 2.54 mm pin socket (for BME280) | `PinSocket_1x04_P2.54mm_Vertical` |
-| - | 1 | BME280 I2C module, 4-pin (VIN, GND, SCL, SDA) | Plugs into J2. Make sure it is BME280, not BMP280 (BMP280 has no humidity) |
-| SW1 | 1 | EC11 rotary encoder with push switch | `RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm` |
-| C1 | 1 | 100 nF capacitor, 0805 | `C_0805_2012Metric` |
-| C2 | 1 | 10 µF capacitor, 0805 | `C_0805_2012Metric` |
+| Ref | Qty | Part | Footprint / notes | Link |
+|---|---|---|---|---|
+| U1 | 1 | Seeed XIAO RP2040 | `XIAO-RP2040-DIP` | [AliExpress](https://www.aliexpress.us/item/3256813046461823.html) |
+| J1 | 1 | 4-pin 2.54 mm pin socket (for OLED) | `PinSocket_1x04_P2.54mm_Vertical` | [Daraz](https://www.daraz.pk/products/5-1x40-254-i4734655.html) |
+| - | 1 | 0.96" 128x64 I2C OLED, SSD1306, 4-pin | Plugs into J1, address 0x3C | [Daraz](https://www.daraz.pk/products/096-128x64-oled-i2c-ssd1306-arduino-raspberry-pi-esp32-luminous-screen-board-i1956995671.html) |
+| J2 | 1 | 4-pin 2.54 mm pin socket (for BME280) | `PinSocket_1x04_P2.54mm_Vertical` | [Daraz](https://www.daraz.pk/products/5-1x40-254-i4734655.html) |
+| - | 1 | BME280 I2C module, 4-pin (VIN, GND, SCL, SDA) | Plugs into J2. Make sure it is BME280, not BMP280 (BMP280 has no humidity) | [Daraz](https://www.daraz.pk/products/bme280-5v-digital-sensor-temperature-humidity-barometric-pressure-sensor-module-i2c-spi-18-5v-i536389145.html) |
+| SW1 | 1 | EC11 rotary encoder with push switch | `RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm` | [Daraz](https://www.daraz.pk/products/ec11-5-20-125-i1968075681.html) |
+| C1 | 1 | 100 nF capacitor, 0805 | `C_0805_2012Metric` | [Instock.pk](https://instock.pk/yageo-multilayer-ceramic-capacitor-mlcc-100nf-0-1uf-0805-10v-10-cc0805krx76bb104.html) |
+| C2 | 1 | 10 µF capacitor, 0805 | `C_0805_2012Metric` | [Instock.pk](https://instock.pk/yageo-multilayer-ceramic-capacitors-mlcc-0805-10-f-10-10v.html) |
+| - | 1 | Sensor_dashboard PCB | Order from the Gerber files exported from `Sensor_dashboard.kicad_pcb` | [JLCPCB](https://jlcpcb.com) |
 
 ## Design decisions
 
